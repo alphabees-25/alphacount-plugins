@@ -1,0 +1,16 @@
+{
+  "name": "alphacount-plugins",
+  "owner": {
+    "name": "Alphabees GbR",
+    "url": "https://alphacount.ai"
+  },
+  "description": "Plugins von Alphabees für AlphaCount, die Buchhaltung für deutsche Unternehmen.",
+  "plugins": [
+    {
+      "name": "alphacount",
+      "source": "./plugins/alphacount",
+      "description": "Buchhaltung für deutsche Unternehmen in Claude: Belege, Bank, Rechnungen, Mahnungen, UStVA und Berichte – mit AlphaCount als führendem System.",
+      "version": "0.1.0"
+    }
+  ]
+}

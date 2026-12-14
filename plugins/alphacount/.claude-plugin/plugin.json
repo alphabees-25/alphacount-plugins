@@ -1,0 +1,25 @@
+{
+  "name": "alphacount",
+  "displayName": "AlphaCount",
+  "version": "0.1.0",
+  "description": "Buchhaltung für deutsche Unternehmen in Claude: Belege, Bank, Rechnungen, Mahnungen, UStVA und Berichte – mit AlphaCount als führendem System.",
+  "author": {
+    "name": "Alphabees GbR",
+    "url": "https://alphacount.ai"
+  },
+  "homepage": "https://alphacount.ai",
+  "repository": "https://github.com/alphabees-25/alphacount-plugins",
+  "license": "MIT",
+  "keywords": [
+    "buchhaltung",
+    "bookkeeping",
+    "germany",
+    "datev",
+    "ustva",
+    "elster",
+    "rechnungen",
+    "belege"
+  ],
+  "privacyPolicy": "https://alphacount.ai/datenschutz",
+  "support": "https://alphacount.ai/kontakt"
+}
