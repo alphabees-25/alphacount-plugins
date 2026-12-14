@@ -1,20 +1,18 @@
-# AlphaCount plugins for Claude
+# Plugins von Alphabees
 
-Bookkeeping for German companies in Claude: receipts, bank, invoices, VAT and annual returns.
+Der Marktplatz für AlphaCount, die Buchhaltung für deutsche Unternehmen. Er enthält ein Plugin: **AlphaCount** –
+Belege, Bank, Rechnungen, Mahnungen, Umsatzsteuer-Voranmeldung und Berichte in Claude, mit AlphaCount als
+führendem System. Was es liest, schreibt und sendet, steht in `plugins/alphacount/README.md`.
 
-This repository is the marketplace Claude installs the AlphaCount plugin from. It is **generated** from the
-AlphaCount repository — do not edit it by hand and do not open pull requests here; changes made here are
-overwritten.
+**Vorabversion zum Testen.** Skills und Texte können sich noch ändern.
 
-> **Pre-release test build (0.1.0).** Not listed in the Claude directory yet. Some actions the skills name
-> (the free "Start" plan, statement import, Qonto and Revolut) are not live on the AlphaCount server yet.
-
-## Install
-
-Claude Code:
+Installieren in Claude Code:
 
     /plugin marketplace add alphabees-25/alphacount-plugins
     /plugin install alphacount@alphacount-plugins
 
-Claude Desktop and Cowork: add the marketplace `alphabees-25/alphacount-plugins` in the plugin settings and
-install **AlphaCount**. Then connect your AlphaCount account when Claude asks.
+In Claude Desktop und Cowork: in den Plugin-Einstellungen den Marktplatz `alphabees-25/alphacount-plugins` hinzufügen und
+AlphaCount installieren.
+
+Dieses Repository wird aus AlphaCount erzeugt; Änderungen hier werden beim nächsten Veröffentlichen überschrieben.
+Version 0.1.1. Hilfe: https://alphacount.ai/kontakt

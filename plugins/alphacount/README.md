@@ -17,7 +17,11 @@ Verbinden eins an; der Start-Tarif kostet nichts.
 
 Installieren in Claude Code:
 
-    /plugin install alphacount --marketplace alphabees-25/alphacount-plugins
+    /plugin marketplace add alphabees-25/alphacount-plugins
+    /plugin install alphacount@alphacount-plugins
 
-Version 0.1.0. Datenschutz: https://alphacount.ai/datenschutz · AGB: https://alphacount.ai/agb ·
+In Claude Desktop und Cowork: in den Plugin-Einstellungen den Marktplatz `alphabees-25/alphacount-plugins` hinzufügen und
+AlphaCount installieren.
+
+Version 0.1.1. Datenschutz: https://alphacount.ai/datenschutz · AGB: https://alphacount.ai/agb ·
 Hilfe: https://alphacount.ai/kontakt
