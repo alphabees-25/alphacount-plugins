@@ -11,6 +11,8 @@ Die Person hat das Plugin gerade verbunden. Ziel: in wenigen Minuten der erste e
 ## So geht es richtig
 
 1. Mit `organization.get` die Organisation und ihre Firmen lesen. Gibt es mehr als eine Firma, fragen, mit welcher es losgeht; sonst die eine nennen.
+   - Mehrere Firmen: sobald die Person eine gewählt hat, sie mit `select_entity` (die `entity_id` aus `list_entities`) aktiv setzen – vor jeder Aktion, die eine Firma braucht. Danach in einer Zeile sagen, welche Firma jetzt aktiv ist.
+   - Eine Firma: kein `select_entity`, sie ist schon aktiv.
 2. Mit `setup.get_status` lesen, was fehlt. Kurz sagen, was schon steht, und **einen** nächsten Schritt vorschlagen – den ersten offenen Punkt der Liste.
 3. Den Tarif nennen, wenn er die Wahl ändert: mit `billing.get_credits` Credits, im Start-Tarif die Monatsgrenzen (20 Belege, 20 Ausgangsrechnungen, ein Bankkonto). Nicht verkaufen, nur sagen, was geht.
 4. Den Schritt gemeinsam erledigen:
