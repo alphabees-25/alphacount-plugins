@@ -23,5 +23,5 @@ Installieren in Claude Code:
 In Claude Desktop und Cowork: in den Plugin-Einstellungen den Marktplatz `alphabees-25/alphacount-plugins` hinzufügen und
 AlphaCount installieren.
 
-Version 0.1.2. Datenschutz: https://alphacount.ai/datenschutz · AGB: https://alphacount.ai/agb ·
+Version 0.1.5. Datenschutz: https://alphacount.ai/datenschutz · AGB: https://alphacount.ai/agb ·
 Hilfe: https://alphacount.ai/kontakt
