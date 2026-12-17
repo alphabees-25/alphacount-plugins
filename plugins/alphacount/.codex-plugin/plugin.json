@@ -1,7 +1,7 @@
 {
   "name": "alphacount",
   "displayName": "AlphaCount",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Buchhaltung für deutsche Unternehmen in Claude: Belege, Bank, Rechnungen, Mahnungen, UStVA und Berichte – mit AlphaCount als führendem System.",
   "author": {
     "name": "Alphabees UG (haftungsbeschränkt)",
