@@ -1,7 +1,7 @@
 {
   "name": "alphacount",
   "displayName": "AlphaCount",
-  "version": "0.1.7",
+  "version": "0.1.11",
   "description": "Buchhaltung für deutsche Unternehmen in Claude: Belege, Bank, Rechnungen, Mahnungen, UStVA und Berichte – mit AlphaCount als führendem System.",
   "author": {
     "name": "Alphabees UG (haftungsbeschränkt)",
@@ -22,6 +22,7 @@
   ],
   "privacyPolicy": "https://alphacount.ai/datenschutz",
   "support": "https://alphacount.ai/kontakt",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "mcpServers": "./.mcp.json"
 }
