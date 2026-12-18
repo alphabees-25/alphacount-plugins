@@ -13,4 +13,4 @@ In Claude Desktop und Cowork: in den Plugin-Einstellungen den Marktplatz `alphab
 AlphaCount installieren.
 
 Dieses Repository wird aus AlphaCount erzeugt; Änderungen hier werden beim nächsten Veröffentlichen überschrieben.
-Version 0.1.6. Hilfe: https://alphacount.ai/kontakt
+Version 0.1.7. Hilfe: https://alphacount.ai/kontakt

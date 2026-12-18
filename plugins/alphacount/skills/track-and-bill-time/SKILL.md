@@ -13,7 +13,7 @@ description: 'Erfasst Projektzeiten und rechnet sie als Rechnungsentwurf ab; Aus
 
 ## So geht es richtig
 
-1. Projekt mit project.list finden; fehlt es, mit Kunde und Stundensatz anlegen (Zustimmung einholen).
+1. Projekt mit project.list finden; fehlt es, mit Kunde und Stundensatz anlegen (Zustimmung einholen). Der Stundensatz ist netto: die Umsatzsteuer kommt auf der Rechnung hinzu, beim Kleinunternehmer und bei Reverse Charge keine. Nennt jemand einen Bruttosatz, nach dem Nettosatz fragen statt selbst umzurechnen.
 2. Zeiteinträge mit klarer Leistungsbeschreibung erfassen — sie erscheinen wörtlich auf der Rechnung.
 3. Abrechnen erzeugt einen Entwurf mit einem Posten je Zeiteintrag; Summen dem Nutzer zeigen.
 4. Ausstellen und Versand nur nach Freigabe (approval-pflichtig).

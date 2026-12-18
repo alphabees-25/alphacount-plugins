@@ -10,7 +10,7 @@
       "name": "alphacount",
       "source": "./plugins/alphacount",
       "description": "Buchhaltung für deutsche Unternehmen in Claude: Belege, Bank, Rechnungen, Mahnungen, UStVA und Berichte – mit AlphaCount als führendem System.",
-      "version": "0.1.6"
+      "version": "0.1.7"
     }
   ]
 }
